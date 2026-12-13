@@ -1,4 +1,17 @@
 {
  "interval": 5,
- "slides": []
+ "slides": [
+  {
+   "id": "ec920b7341",
+   "file": "ec920b7341.jpg",
+   "title": "",
+   "link": "",
+   "active": true,
+   "crop": {
+    "z": 1.0,
+    "cx": 0.5,
+    "cy": 0.5
+   }
+  }
+ ]
 }
